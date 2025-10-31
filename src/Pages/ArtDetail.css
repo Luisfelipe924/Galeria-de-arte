@@ -1,0 +1,99 @@
+.background-video {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh; 
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.4);
+}
+
+.page-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+
+.page {
+    background-color: rgba(15, 15, 28, 0.85);
+    color: #fff;
+    padding: 2.5rem 3rem;
+    border-radius: 18px;
+    box-shadow: 0 0 25px 6px rgba(0, 255, 136, 0.25);
+    text-align: center;
+    max-width: 80vw;
+    max-height: 85vh;
+    overflow: auto;
+    animation: glowPulse 6s ease-in-out infinite;
+    z-index: 10;
+    backdrop-filter: blur(4px);
+}
+
+@keyframes glowPulse {
+    0%, 100% { box-shadow: 0 0 25px 6px rgba(0, 255, 136, 0.25); }
+    50% { box-shadow: 0 0 35px 10px rgba(0, 255, 136, 0.45); }
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+p {
+    font-size: 1rem;
+    color: #b5b5b5;
+    margin-bottom: 20px;
+}
+
+
+.art-image {
+    width: auto;
+    height: auto;
+    max-width: 70vw;
+    max-height: 60vh;
+    object-fit: contain;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.art-image:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 50px rgba(0, 255, 136, 0.8);
+}
+
+.buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+}
+
+button {
+    background-color: #111;
+    color: #fff;
+    border: 1px solid #00ff88;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+    background-color: #00ff88;
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.7);
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
